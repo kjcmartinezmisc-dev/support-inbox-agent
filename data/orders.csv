@@ -1,0 +1,7 @@
+order_id,customer_email,customer_name,status,carrier,tracking_number,eta,items
+ORD-1001,maria.santos@example.com,Maria Santos,shipped,ShippIT,SH123456789,2026-11-27,Linen shirt x2
+ORD-1002,ben.cruz@example.com,Ben Cruz,delivered,StarShipIT,SS987654321,2026-11-20,Denim jacket x1
+ORD-1003,ana.reyes@example.com,Ana Reyes,processing,,,2026-11-30,Wrap dress x1; Belt x1
+ORD-1004,leo.tan@example.com,Leo Tan,delayed,ShippIT,SH555000111,2026-12-02,Wool coat x1
+ORD-1005,sofia.lim@example.com,Sofia Lim,return_requested,StarShipIT,SS222333444,2026-11-18,Silk scarf x3
+ORD-1006,paolo.diaz@example.com,Paolo Diaz,cancelled,,,,Cotton tee x4
